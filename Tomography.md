@@ -10,15 +10,16 @@ The tomography processing pipeline consists of:
 The following executables need to be accessible by the processing services:
 - MotionCor2
 - ctffind4
+- Imod (specifically newstack and rotatevol)
 - AreTomo2
-- topaz
-- membrain
 
 ### Workflow
 The following processing services need to be run:
 ProcessRecipe, MotionCorr, CTFFind, TomoAlign, Denoise, MembrainSeg
 
-Optionally, Images and NodeCreator services can be run to create thumbnail images and write Relion 5 star files.
+
+
+Optionally, Images and NodeCreator services can be run to create thumbnail images and write Relion 5 star files. If an ispyb database is available the results can be inserted into that with the EMISPyB service.
 
 All the services are started using:
 ```bash
