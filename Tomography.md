@@ -13,13 +13,14 @@ The following executables need to be accessible by the processing services:
 - Imod (specifically newstack and rotatevol)
 - AreTomo2
 
+
 ### Workflow
 The following processing services need to be run:
 ProcessRecipe, MotionCorr, CTFFind, TomoAlign, Denoise, MembrainSeg
 
-
-
 Optionally, Images and NodeCreator services can be run to create thumbnail images and write Relion 5 star files. If an ispyb database is available the results can be inserted into that with the EMISPyB service.
+
+![tomo_outline](https://github.com/user-attachments/assets/bb7aa657-9dfd-45e8-8c7e-fcfe0b43259c)
 
 All the services are started using:
 ```bash
