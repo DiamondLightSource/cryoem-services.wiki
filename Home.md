@@ -1,1 +1,1 @@
-Welcome to the cryoem-services wiki!
+cryoem-services is an interface to cryo-EM processing software. It can run live automated processing of single particle and tomography data in conjunction with [`Murfey`](https://github.com/DiamondLightSource/python-murfey)
