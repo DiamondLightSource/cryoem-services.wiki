@@ -6,7 +6,7 @@ The tomography processing pipeline consists of:
 - Tomogram denoising using Topaz
 - Segmentation using membrain-seg
 
-### Requirements
+# Requirements
 The following executables need to be accessible by the processing services:
 - MotionCor2
 - ctffind4
@@ -14,7 +14,7 @@ The following executables need to be accessible by the processing services:
 - AreTomo2
 
 
-### Workflow
+# Workflow
 The following processing services need to be run:
 ProcessRecipe, MotionCorr, CTFFind, TomoAlign, Denoise, MembrainSeg
 
