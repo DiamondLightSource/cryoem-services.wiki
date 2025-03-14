@@ -1,4 +1,4 @@
-A yaml configuration file is needed to start the processing services and wrappers.
+A yaml configuration file is needed to start the processing services and wrappers, supplied using the `-c` flag.
 
 The minimum requirements of this are
 
